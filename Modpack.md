@@ -36,3 +36,29 @@ advanced-brightness-fullbright-mod-200)
 16-[Industrial Craft 2](http://forum.industrial-craft.net/index.php?page=Index)
 
 17-[Inventory Tweaks](https://inventory-tweaks.readthedocs.org/en/latest/)
+
+18-[Iron Chests](http://www.curse.com/mc-mods/minecraft/228756-iron-chests)
+
+19-[LiteLoader](http://www.liteloader.com/)
+
+20-[Magical Crops](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287451-magical-crops-farm-your-resources-3-2-0-who-stole)
+
+21-[Tinkers Construct and loaders](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2218638-tinkers-construct)
+
+22-[Mekanism and MkGenerator](http://aidancbrady.com/mekanism/download/)
+
+23-[NEI and Plugins](http://www.8minecraft.org/nei-plugins-mod/)
+
+24-[ChatBubbles](http://www.minecraftmods.com/chat-bubbles/)
+
+25-[VoxelMap](http://minecraft.curseforge.com/mc-mods/225179-voxelmap)
+
+26-[MPS and Loaders](http://machinemuse.net/)
+
+27-[OpenBlocks](http://openmods.info/)
+
+28-[Optifine](https://optifine.net/home)
+
+29-[PneumaticCraft](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289696-techmod-pneumaticcraft)
+
+30-[ThaumCraft](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289696-techmod-pneumaticcraft)
