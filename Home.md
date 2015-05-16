@@ -1,3 +1,3 @@
 #Bem-vindos ao Wiki de BlackCraft Server!
 
-###[Modpack](/Modpack)
+###[Modpack](/GabrielGamer66/BlackCraftServer/wiki/Modpack)
